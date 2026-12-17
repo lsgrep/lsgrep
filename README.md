@@ -4,3 +4,4 @@ ML and backend engineer.
 
 - [overlay.one](https://overlay.one)
 - [segue.app](https://segue.app)
+- [rdo.run](https://rdo.run)
